@@ -6,6 +6,9 @@ This repository presents a comparative real estate analytics study examining res
 - **Affordability & Socio-Economic Drivers:** Evaluate how household income proxies, price-to-area ratios, and urban density shape buyer and renter preferences.
 - **Location & Amenity Impact:** Assess the influence of neighbourhood tier, proximity to commercial hubs, and infrastructure access on property valuation.
 
+  ## Dashboard Preview
+![Lagos & Mumbai Property Choice Dashboard](dashboards/dashboard_overview.png)
+
 ## Tools & Technologies
 - **Programming & Analysis:** Python (`Pandas`, `NumPy`)
 - **Statistical Methods:** Descriptive statistics, correlation analysis, hypothesis testing, and comparative distribution profiling
