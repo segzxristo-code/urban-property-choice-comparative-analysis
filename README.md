@@ -7,8 +7,8 @@ This repository presents a comparative real estate analytics study examining res
 - **Location & Amenity Impact:** Assess the influence of neighbourhood tier, proximity to commercial hubs, and infrastructure access on property valuation.
 
   ## Dashboard Preview
-![Lagos & Mumbai Property Choice Dashboard](dashboards/Lagos_Dashboard.png)
-![Lagos & Mumbai Property Choice Dashboard](dashboards/Mumbai_Dashboard.png)
+![Lagos & Mumbai Property Choice Dashboard](dashboards/Lagos_dashboard.png)
+![Lagos & Mumbai Property Choice Dashboard](dashboards/Mumbai_dashboard.png)
 
 ## Tools & Technologies
 - **Programming & Analysis:** Python (`Pandas`, `NumPy`)
